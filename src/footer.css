@@ -1,0 +1,525 @@
+footer{
+    height:100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer>article{
+    height:80%;
+    width: 90%;
+}
+footer>article>.fdiv1{
+    height:80%;
+    width: 100%;
+    display:flex;
+}
+footer>article>.fdiv1>.sp{
+    height:100%;
+    width: 15%;
+    fill:white;
+    display: flex;
+    justify-content: left;
+    margin-top: 30px;
+}
+footer>article>.fdiv1>.sp>svg{
+    height:80px;
+    width: 80%;
+    text-shadow: none;
+}
+footer>article>.fdiv1>.cmp{
+    height:100%;
+    width: 15%;
+    display:flex;
+    margin-left: 40px;
+    margin-top: 50px;
+}
+.dhead{
+    color: #919496;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer>article>.fdiv1>.cmp>dl>dd{
+    margin-top: 20px;
+}
+footer>article>.fdiv1>.com>dl>dd{
+    margin-top: 20px;
+}
+footer>article>.fdiv1>.use>dl>dd{
+    margin-top: 20px;
+}
+footer>article>.fdiv1>.icon>ul>li{
+    margin-top: 10px;
+}
+.dlink{
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-decoration: none;
+}
+footer>article>.fdiv1>.com{
+    height:100%;
+    width: 15%;
+    display:flex;
+    margin-top: 50px;
+    margin-left: 40px;
+}
+footer>article>.fdiv1>.use{
+    height:100%;
+    width: 15%;
+    display:flex;
+    margin-top: 50px;
+    margin-left: 40px;
+}
+footer>article>.fdiv1>.icon{
+    height:100%;
+    width: 40%;
+    display:flex;
+    justify-content: end;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    margin: 0 15px 0 auto;
+}
+footer>article>.fdiv1>.icon>ul>li{
+    list-style-type: none;
+    margin-right: 15px;
+}
+footer>article>.fdiv1>.icon>ul>li>a{
+    height: 54px;
+    width: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;  
+    border-radius: 50%;
+    background-color: #222326;
+    color: white;
+}
+footer>article>.fdiv1>.icon>ul>li>a>span{
+    height: 24px;
+    width: 24px;
+    display: block;
+}
+footer>article>.fdiv1>.icon>ul{
+    display: flex;
+    justify-content: end;
+    margin: 20px 0 0;
+    padding: 0;
+    /* display: block; */
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    padding-inline-start: 40px;
+}
+.insta{
+    background: no-repeat url("./assets/instaicon.svg"),currentColor;
+}
+.twit{
+    background: no-repeat url("./assets/twiticon.svg"),currentColor;
+    
+}
+.fb{
+    background: no-repeat url("./assets/fbicon.svg"),currentColor;
+}
+footer>article>.glob{
+    height:10%;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+footer>article>.glob>a{
+    color: #919496!important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+}
+footer>article>.lis{
+    height:10%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+}
+footer>article>.lis>ul{
+    list-style-type: none;
+     display: flex;
+}
+footer>article>.lis>ul>li{
+    height: 80%;
+    padding:12px;
+    /* display: flex;
+    justify-content: space-evenly; */
+}
+footer>article>.lis>ul>li>a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #919496!important;
+    font-size: 12px;
+}
+footer>article>.lis>span{
+    color: #919496;
+    font-size: 13px;
+    text-align: center;
+}
+.lin:hover{
+    color: #1ED760;
+}
+
+.listen{
+    height: 90vh;
+    width: 100%;
+    background-image: url("./assets/premium-listen.png");
+    background-size: 80%;
+    background-position: right top !important;
+    background-repeat: none;
+    
+}
+.listen>article{
+    height: 100%;
+    width: 50%;
+    padding: 70px 40px 40px;
+    background: linear-gradient(rgb(225, 180, 187),black,black);
+    color:white;
+}
+.listen>article>.cont{
+    height: 50%;
+    width: 100%;
+    margin-left: 20px;
+}
+.listen>article>.cont>h1{
+    width: 100%;
+    height: 60%;
+    line-height: 48px;
+    font-size:37px;
+    font-weight: bolder;
+}
+.listen>article>.cont>h2{
+    width: 100%;
+    height: 40%;
+    padding-top: 30px;
+    font-size:22px;
+}
+.listen>article>.but{
+    height: 50%;
+    width: 100%;
+    /* background-color: brown; */
+    margin-left: 20px;
+}
+.listen>article>.but>.trybtn{
+    border:none;
+    background-color: pink;
+}
+.listen>article>.but>button{
+    height: 25%;
+    width: 40%;
+    font-size: 16px;
+    font-weight: bolder;
+    border-radius: 30px;
+    border:2px solid white;
+}
+.listen>article>.but>p{
+    height:20%;
+    width: 100%;
+    font-size: 11px;
+    padding-top: 38px;
+}
+
+
+.afford{
+    height: 300vh;
+    width: 100%;
+    background-color: black;
+    color:white;
+}
+.afford>div{
+    height: 85vh;
+    width: 100%;
+    text-align: center;
+}
+.afford>div>h1{
+    height: 10%;
+    font-size: 36px;
+    font-weight: bolder;
+}
+.afford>div>p{
+    height: 40px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.afford>div>ul{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.afford>div>ul>li{
+    height: 80%;
+    margin-top: 3px;
+    margin-left: 5px;
+    width: 40px;
+    border:none;
+    background-color: white;
+    border-radius: 5px;
+}
+.afford>div>ul>li>img{
+    height: 100%;
+    width: 100%;
+}
+.afford>div>aside{
+    margin-top: 25px;
+    margin-left: 90px;
+    height: 45%;
+    width: 85%;
+    /* border:4px double blue; */
+    background: linear-gradient(rgb(18, 18, 18), rgb(18, 18, 18)) padding-box padding-box, linear-gradient(to right, rgb(176, 13, 110), rgb(8, 71, 145)), border-box border-box;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    border-left: 4px solid rgb(176, 13, 110) !important;
+    border-right: 4px solid rgb(8, 71, 145) !important;
+    border-radius: 12px;
+}
+.afford>div>aside>div{
+    margin-left: 380px;
+    height: 100%;
+    width: 30%;
+}
+.afford>div>aside>div>h1{
+    height: 20%;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bolder;
+    padding-top: 16px;
+}
+.afford>div>aside>div>ul{
+    height: 80%;
+    width: 100%;
+    font-size: 14px;
+    text-align: left;
+    padding-left: 60px;
+}
+.afford>.month{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.afford>.month>div{
+    margin-left: 25px;
+    height: 80%;
+    width: 28%;
+    background: linear-gradient(rgb(18, 18, 18), rgb(18, 18, 18)) padding-box padding-box, linear-gradient(to right, rgb(176, 13, 110), rgb(8, 71, 145)), border-box border-box;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    border-radius: 10px;
+}
+.afford>.month>.md1,.md2,.md3{
+    margin-left: 20px;
+    padding:18px;
+    border-color: rgb(255, 210, 215);
+    border-left: 4px solid rgb(255, 210, 215) !important;
+    border-right: 4px solid rgb(255, 210, 215) !important;
+}
+.head{
+    height: 8%;
+    width: 45%;
+    padding:4px;
+    border-radius: 2px;
+    background-color: rgb(255, 210, 215);
+    color:black;
+    text-align: left;
+    font-weight: bolder;
+    font-size: 16px;
+}
+.afford>.month>.md1>div{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.afford>.month>.md2>span{
+    width: 30%;
+    padding-bottom: 30px;
+    margin-left: 250px;
+    font-weight: bolder;
+}
+.afford>.month>.md2>span>.sp{
+    margin-left: 250px;
+    padding-bottom: 30px;
+}
+.afford>.month>.md2>ul{
+    padding-top: 42px;
+    margin-bottom: 45px;
+}
+.afford>.month>.md2>button{
+    margin-top: 20px;
+    background-color: rgb(255, 200, 98);
+}
+.afford>.month>.md2>h1{
+    font-weight: bolder;
+    font-size: 25px;
+    margin-right: 140px;
+}
+.afford>.month>.md1>div>h3{
+    height: 100%;
+    width: 75%;
+    text-align: left;
+    font-weight: bolder;
+    font-size: 25px;
+}
+.dvin{
+    height: 100%;
+    width:30%;
+    padding-top:20px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 20px;
+}
+.sp{
+    font-weight: lighter;
+    font-size: 10px;
+}
+.afford>.month>.md2{
+border-color: rgb(255, 200, 98);
+border-left: 4px solid rgb(255, 200, 98) !important;
+border-right: 4px solid rgb(255, 200, 98) !important;
+}
+.afford>.month>.md3{
+    border-color: rgb(165, 187, 209);
+    border-left: 4px solid rgb(165, 187, 209) !important;
+    border-right: 4px solid rgb(165, 187, 209) !important;
+}
+.afford>.md4{
+    height: 80vh;
+    width: 28%;
+    margin-left: 465px;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    border-left: 4px solid rgb(196, 177, 212) !important;
+    border-right: 4px solid rgb(196, 177, 212) !important;
+    
+    border-color: rgb(196, 177, 212);
+    border-radius: 12px;
+}
+.lisitem{
+    height: 40%;
+    width: 100%;
+    text-align: left;
+    list-style-type: disc;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+.btmd{
+    height: 11%;
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color:black;
+    border-radius: 30px;
+    background-color:rgb(255, 210, 215);
+    font-size:16px;
+    font-weight: bolder;
+    border:none;
+}
+.para{
+    height: 9%;
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+.para>a{
+    text-decoration: underline;
+}
+.afford>.month>.md3>h1{
+    color:white;
+    text-align: left;
+    font-weight: bolder;
+    font-size: 25px;
+}
+.afford>.month>.md3>span{
+    font-weight: bold;
+    margin-left: 250px;
+}
+.afford>.month>.md3>span>span{
+    font-weight: lighter;
+    margin-left: 250px;
+}
+.afford>.month>.md3>ul{
+    margin-top: 30px;
+}
+.afford>.month>.md3>button{
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.afford>.md4{
+    height: 80vh;
+    width: 28%;
+    padding:18px;
+}
+.afford>.md4>h1{
+    background-color: rgb(196, 177, 212);
+    height: 8%;
+    width: 45%;
+    padding:4px;
+    border-radius: 2px;
+    color:black;
+    text-align: left;
+    font-weight: bolder;
+    font-size: 16px;
+}
+.afford>.md4>div{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.afford>.md4>button{
+    background-color: rgb(196, 177, 212);
+}
+
+.afford>.md4>div>h3{
+    height: 100%;
+    width: 75%;
+    text-align: left;
+    margin-top: 20px;
+    font-weight: bolder;
+    font-size: 25px;
+}
+.afford>.md4>.lt{
+    height: 40%;
+    width: 100%;
+    text-align: left;
+    list-style-type: disc; 
+    padding-left: 20px;
+    padding-top: 10px;
+}
+.afford>.md4>.btmd{
+    height: 11%;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color:black;
+    border-radius: 30px;
+    background-color:rgb(196, 177, 212);
+    font-size:16px;
+    font-weight: bolder;
+    border:none;
+}
+.afford>.md4>.para{
+    height: 15%;
+    width: 100%;
+    font-size: 10px;
+    /* text-align: center; */
+    font-weight: bold;
+}
